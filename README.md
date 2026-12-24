@@ -3,8 +3,8 @@
 **Bechedaw.com** is a full-stack, role-based community marketplace where users can safely buy and sell pre-owned goods with verified sellers, moderated listings, Stripe-secured payments, and an AI-powered shopping assistant.
 
 ## Live Site
-- **Live URL:** https://bechedaw-marketplace.vercel.app (update with your deployed URL)
-- **Server API URL:** https://bechedaw-api.vercel.app (update with your deployed API URL)
+- **Live URL:** https://bechedaw-client-kappa.vercel.app
+- **Server API URL:** https://bechedaw-server-beryl.vercel.app
 
 ## Key Features
 - **Three-Role RBAC (`Admin`, `Seller`, `User`):** Powered by BetterAuth + MongoDB Adapter + JWT verification.
